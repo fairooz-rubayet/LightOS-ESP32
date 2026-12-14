@@ -1,0 +1,16 @@
+Welcome to LightOS for ESP32!
+================================
+
+This file lives in the ESP32 flash filesystem (LittleFS).
+It was put here by `pio run -t uploadfs` from the data/ folder.
+
+Things to try in the shell:
+  help            - every command
+  ls              - list files
+  cat welcome.txt - read this file again
+  apps            - see the built-in programs
+  run snake       - play snake
+  edit notes.txt  - write your own file (.save to exit)
+
+Files survive reboots. Use `web start` (after connecting Wi-Fi)
+to browse them from a web browser too.

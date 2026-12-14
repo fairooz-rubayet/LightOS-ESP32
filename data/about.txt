@@ -1,0 +1,9 @@
+LightOS - a super-lightweight computer system for the ESP32.
+
+Kernel + lightsh shell + LittleFS filesystem + built-in apps
+(editor, calculator, snake, system monitor, settings) + Wi-Fi
+manager and a tiny web server, all in one small firmware image
+with zero required external libraries.
+
+Source: https://github.com/jayemabu-spec/LightOS-ESP32
+License: MIT
