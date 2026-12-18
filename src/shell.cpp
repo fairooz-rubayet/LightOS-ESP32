@@ -172,7 +172,7 @@ static void execLine(const String &rawLine) {
     con_printf("%s %s \"%s\" - a super-lightweight computer system for ESP32\r\n",
                LIGHTOS_NAME, LIGHTOS_VERSION, LIGHTOS_CODENAME);
     con_println("Kernel + lightsh shell + LittleFS + built-in apps + Wi-Fi/web services.");
-    con_println("Source: https://github.com/jayemabu-spec/LightOS-ESP32");
+    con_println("Source: https://github.com/fairooz-rubayet/LightOS-ESP32");
   }
   else if (cmd == "neofetch" || cmd == "sysinfo" || cmd == "info") printNeofetch();
   else if (cmd == "uname") con_println(os_chipString() + "  LightOS " LIGHTOS_VERSION);

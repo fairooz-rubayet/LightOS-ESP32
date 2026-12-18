@@ -49,7 +49,7 @@ No display is required — the serial terminal **is** the monitor and keyboard.
 ## Quick start (PlatformIO)
 
 ```bash
-git clone https://github.com/jayemabu-spec/LightOS-ESP32.git
+git clone https://github.com/fairooz-rubayet/LightOS-ESP32.git
 cd LightOS-ESP32
 
 pio run -t upload            # flash the OS

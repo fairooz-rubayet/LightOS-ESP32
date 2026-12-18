@@ -70,7 +70,7 @@ void kernel_init() {
     g_vfs.writeFile("/about.txt",
       "LightOS is a super-lightweight computer system for the ESP32.\n"
       "Kernel + lightsh shell + LittleFS + built-in apps + Wi-Fi/web services.\n"
-      "Source: https://github.com/jayemabu-spec/LightOS-ESP32\n");
+      "Source: https://github.com/fairooz-rubayet/LightOS-ESP32\n");
   }
 
   display_init();

@@ -5,5 +5,5 @@ Kernel + lightsh shell + LittleFS filesystem + built-in apps
 manager and a tiny web server, all in one small firmware image
 with zero required external libraries.
 
-Source: https://github.com/jayemabu-spec/LightOS-ESP32
+Source: https://github.com/fairooz-rubayet/LightOS-ESP32
 License: MIT
